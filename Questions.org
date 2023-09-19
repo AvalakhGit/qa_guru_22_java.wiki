@@ -5,4 +5,3 @@ $$x("//div[@data-csui-widget_type='assignments']//div[@class='binf-list-group']/
 кнопка обновить: $("span.icon.cs-reload-icon.icon-reload");
 
 Элемент может уже появиться, а может и "запоздать".
-[TaskList.txt](https://github.com/AvalakhGit/qa_guru_22_java/files/12661982/TaskList.txt)
